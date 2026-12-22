@@ -9,8 +9,10 @@
   width: 40px;
   height: 40px;
 }
-.technologyCard{
+.technologyCard, .technology-card{
   border-radius: 10px;
-  border: 2px;
-  border-color: black;
+  border: 1px solid #e5e7eb;
+  padding: 1.25rem;
+  background: white;
+  height: 100%;
 }
